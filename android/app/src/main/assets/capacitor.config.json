@@ -1,0 +1,8 @@
+{
+	"appId": "com.sigabet.ordertracker",
+	"appName": "Siga Bet Order Tracker",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Siga Bet Order Tracker",
+  "description": "An interactive order management and history tracker for traditional Ethiopian meat houses (Siga Bet), featuring speed order configuration and real-time tallies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

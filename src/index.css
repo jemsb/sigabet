@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-sigared-50: #fef2f2;
+  --color-sigared-100: #fee2e2;
+  --color-sigared-500: #ef4444;
+  --color-sigared-600: #dc2626;
+  --color-sigared-700: #FF5722; /* Align with primary active orange accent */
+  
+  --color-ink-50: #f5f5f5;
+  --color-ink-100: #e5e5e5;
+  --color-ink-800: #262626;
+  --color-ink-900: #1a1a1a;
+  
+  --color-clay-50: #fafafa;
+  --color-clay-100: #f5f5f5;
+  --color-clay-500: #FF5722;
+  --color-clay-600: #e04a1a;
+  --color-clay-700: #b8350d;
+}
+
+@layer base {
+  body {
+    background-color: #FAFAFA;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom shadow & transform effects for the Swiss Brutalist buttons & cards */
+.chunky-shadow-green {
+  box-shadow: 0 10px 0 #1B5E20;
+  transform: translateY(-4px);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.chunky-shadow-green:active {
+  box-shadow: 0 2px 0 #1B5E20;
+  transform: translateY(4px);
+}
+
+.chunky-shadow-dark {
+  box-shadow: 0 6px 0 #1A1A1A;
+  transform: translateY(-2px);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.chunky-shadow-dark:active {
+  box-shadow: 0 1px 0 #1A1A1A;
+  transform: translateY(3px);
+}
+
+.menu-card-brutalist {
+  border: 4px solid #1A1A1A;
+}
+
+.order-number-display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
